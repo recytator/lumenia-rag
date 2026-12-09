@@ -1,0 +1,14 @@
+# Konfiguracja Cloudflare Pages dla strony gabinetu Lumenia z asystentem Lumi.
+name = "lumenia"
+pages_build_output_dir = "public"
+compatibility_date = "2026-11-01"
+
+# Workers AI — binding dostępny w funkcjach jako env.AI (bez klucza API w kodzie).
+[ai]
+binding = "AI"
+
+[vars]
+MODEL_GEN = "@cf/qwen/qwen3.8-27b"          # model generujący (qwen3-30b-a3b-fp8 wycofany 20.11.2026)
+MODEL_EMB = "@cf/baai/bge-m3"              # ten sam model embeddingów co lokalnie (Ollama bge-m3)
+K = "4"
+PROG = "0.43"                               # próg odmowy z kalibracja.py

@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Sekrety
+.env
+.dev.vars
+
+# Cloudflare / Node
+node_modules/
+.wrangler/
+
+# Wygenerowane karty klienta (mogą zawierać dane o zdrowiu)
+wyniki/karty/
+
+# Wersja webowa
+web/node_modules/
+web/.wrangler/
+web/.dev.vars
+
+# Ustawienia narzędzi lokalnych
+.claude/

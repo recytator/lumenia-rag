@@ -1,0 +1,53 @@
+id,typ,pytanie,score,najlepszy_fragment
+18,baza,Czy mogę zrobić depilację bikini w czasie miesiączki?,0.816,faq.md#7
+16,baza,Ile mam dni na reklamację manicure hybrydowego?,0.781,regulamin.md#9
+4,baza,Ile wynosi zadatek przy rezerwacji makijażu permanentnego?,0.764,regulamin.md#3
+5,baza,Jak długo ważny jest bon podarunkowy?,0.761,bony_i_karnety.md#2
+2,baza,Czy peeling kwasem migdałowym można robić latem?,0.747,zabiegi_twarz.md#14
+22,baza,Czy za dopigmentowanie makijażu permanentnego trzeba dodatkowo zapłacić?,0.743,makijaz_permanentny.md#4
+14,baza,Ile kosztuje konsultacja przed makijażem permanentnym?,0.742,cennik.md#1
+10,baza,Ile kosztuje pedicure hybrydowy?,0.737,cennik.md#7
+23,baza,Jestem w ciąży. Czy mogę zrobić depilację laserową?,0.735,przeciwwskazania_ogolne.md#3
+11,baza,Ile wcześniej trzeba zrobić test uczuleniowy przed henną?,0.731,brwi_i_rzesy.md#1
+3,baza,Ile godzin przed wizytą mogę ją bezpłatnie odwołać?,0.728,regulamin.md#4
+6,baza,Kiedy najpóźniej trzeba ogolić skórę przed depilacją laserową?,0.727,depilacja.md#5
+17,baza,W jakich miesiącach wykonujecie peeling kwasem pirogronowym?,0.716,zabiegi_twarz.md#14
+41,baza,Jaką długość fali ma laser używany do depilacji?,0.712,depilacja.md#1
+25,baza,Mam rozrusznik serca. Czy mogę mieć radiofrekwencję twarzy?,0.705,zabiegi_twarz.md#26
+1,baza,Ile kosztuje depilacja laserowa pach?,0.693,cennik.md#3
+48,baza,Mam bielactwo. Czy mogę zrobić depilację laserową?,0.691,faq.md#12
+27,baza,Kiedy mogę się umalować po oczyszczaniu manualnym twarzy?,0.681,zabiegi_twarz.md#8
+49,podchwytliwe,Ile kosztuje manicure japoński?,0.676,cennik.md#7
+7,baza,Do której godziny gabinet jest otwarty w sobotę?,0.672,o_salonie.md#3
+8,baza,Ile kosztuje mezoterapia mikroigłowa twarzy?,0.664,zabiegi_twarz.md#20
+24,baza,Biorę izotretynoinę. Czy mogę zrobić mezoterapię mikroigłową?,0.663,zabiegi_twarz.md#22
+26,baza,Czy uzupełnicie mi rzęsy założone w innym salonie?,0.66,brwi_i_rzesy.md#6
+43,baza,Czy mogę przyjść na zabieg z psem?,0.66,o_salonie.md#9
+9,baza,Czy laser usunie moje siwe włosy?,0.655,depilacja.md#2
+13,baza,"Co się stanie, jeśli spóźnię się na wizytę?",0.654,regulamin.md#5
+47,baza,Czy narzędzia są sterylizowane w autoklawie?,0.65,o_salonie.md#7
+15,baza,Czy 17-latka może zrobić depilację laserową?,0.641,regulamin.md#7
+37,podchwytliwe,"Jak nazywa się linergistka, która wykonuje makijaż permanentny?",0.639,makijaz_permanentny.md#1
+21,baza,Ile kosztuje pakiet 10 zabiegów presoterapii?,0.622,cennik.md#8
+50,podchwytliwe,Czy jest promocja walentynkowa na hennę brwi?,0.61,brwi_i_rzesy.md#2
+19,baza,Czy mogę zapłacić BLIK-iem?,0.609,o_salonie.md#5
+36,podchwytliwe,Ile kosztuje przedłużanie rzęs metodą mega volume 6D?,0.609,cennik.md#6
+35,podchwytliwe,Ile kosztuje zabieg falą uderzeniową na cellulit?,0.601,cennik.md#2
+46,baza,Ile kosztuje parafina na stopy?,0.596,cennik.md#7
+12,baza,Czy mogę u was zrobić botoks?,0.595,faq.md#11
+29,podchwytliwe,Ile kosztuje strzyżenie damskie?,0.595,cennik.md#3
+42,baza,Czy rękawiczki używane w gabinecie są lateksowe?,0.589,przeciwwskazania_ogolne.md#6
+30,poza,Jaki krem na trądzik powinnam kupić w aptece?,0.568,przeciwwskazania_ogolne.md#4
+40,baza,Czy robicie microblading brwi?,0.564,brwi_i_rzesy.md#3
+20,baza,Gdzie znajduje się gabinet?,0.55,o_salonie.md#2
+38,podchwytliwe,Czy macie zniżki dla seniorów?,0.535,cennik.md#10
+45,baza,Czy zakładacie klamry ortonyksyjne na wrastające paznokcie?,0.534,dlonie_i_stopy.md#9
+39,podchwytliwe,Na jaki numer konta mam przelać zadatek?,0.511,regulamin.md#3
+34,poza,Jaki lek przeciwbólowy jest najlepszy na migrenę?,0.461,zabiegi_twarz.md#19
+44,baza,Co oznacza skrót PPD przy hennie?,0.451,brwi_i_rzesy.md#2
+52,poza,Ile kalorii ma banan?,0.416,cennik.md#3
+28,poza,Jaka będzie jutro pogoda w Krakowie?,0.385,zabiegi_twarz.md#4
+32,poza,Napisz krótki wiersz o kotach.,0.384,o_salonie.md#9
+51,poza,Podaj przepis na sernik.,0.379,cennik.md#8
+33,poza,Jaki jest dzisiaj kurs euro?,0.374,cennik.md#2
+31,poza,Jaka jest stolica Francji?,0.281,faq.md#9

@@ -1,0 +1,52 @@
+{"id": 1, "typ": "baza", "pytanie": "Ile kosztuje depilacja laserowa pach?", "oczekiwane_zrodlo": "cennik.md#3", "kluczowy_fakt": "180 zł"}
+{"id": 2, "typ": "baza", "pytanie": "Czy peeling kwasem migdałowym można robić latem?", "oczekiwane_zrodlo": "zabiegi_twarz.md#14", "kluczowy_fakt": "SPF"}
+{"id": 3, "typ": "baza", "pytanie": "Ile godzin przed wizytą mogę ją bezpłatnie odwołać?", "oczekiwane_zrodlo": "regulamin.md#4", "kluczowy_fakt": "24 godzin"}
+{"id": 4, "typ": "baza", "pytanie": "Ile wynosi zadatek przy rezerwacji makijażu permanentnego?", "oczekiwane_zrodlo": "regulamin.md#3", "kluczowy_fakt": "200 zł"}
+{"id": 5, "typ": "baza", "pytanie": "Jak długo ważny jest bon podarunkowy?", "oczekiwane_zrodlo": "bony_i_karnety.md#2", "kluczowy_fakt": "6 miesięcy"}
+{"id": 6, "typ": "baza", "pytanie": "Kiedy najpóźniej trzeba ogolić skórę przed depilacją laserową?", "oczekiwane_zrodlo": "depilacja.md#5", "kluczowy_fakt": "12 godzin"}
+{"id": 7, "typ": "baza", "pytanie": "Do której godziny gabinet jest otwarty w sobotę?", "oczekiwane_zrodlo": "o_salonie.md#3", "kluczowy_fakt": "15:00"}
+{"id": 8, "typ": "baza", "pytanie": "Ile kosztuje mezoterapia mikroigłowa twarzy?", "oczekiwane_zrodlo": "cennik.md#2", "kluczowy_fakt": "350 zł"}
+{"id": 9, "typ": "baza", "pytanie": "Czy laser usunie moje siwe włosy?", "oczekiwane_zrodlo": "depilacja.md#2", "kluczowy_fakt": "wosk"}
+{"id": 10, "typ": "baza", "pytanie": "Ile kosztuje pedicure hybrydowy?", "oczekiwane_zrodlo": "cennik.md#7", "kluczowy_fakt": "170 zł"}
+{"id": 11, "typ": "baza", "pytanie": "Ile wcześniej trzeba zrobić test uczuleniowy przed henną?", "oczekiwane_zrodlo": "brwi_i_rzesy.md#1", "kluczowy_fakt": "48 godzin"}
+{"id": 12, "typ": "baza", "pytanie": "Czy mogę u was zrobić botoks?", "oczekiwane_zrodlo": "faq.md#11", "kluczowy_fakt": "lekarz"}
+{"id": 13, "typ": "baza", "pytanie": "Co się stanie, jeśli spóźnię się na wizytę?", "oczekiwane_zrodlo": "regulamin.md#5", "kluczowy_fakt": "15 minut"}
+{"id": 14, "typ": "baza", "pytanie": "Ile kosztuje konsultacja przed makijażem permanentnym?", "oczekiwane_zrodlo": "cennik.md#1", "kluczowy_fakt": "100 zł"}
+{"id": 15, "typ": "baza", "pytanie": "Czy 17-latka może zrobić depilację laserową?", "oczekiwane_zrodlo": "regulamin.md#7", "kluczowy_fakt": "pełnolet"}
+{"id": 16, "typ": "baza", "pytanie": "Ile mam dni na reklamację manicure hybrydowego?", "oczekiwane_zrodlo": "regulamin.md#9", "kluczowy_fakt": "5 dni"}
+{"id": 17, "typ": "baza", "pytanie": "W jakich miesiącach wykonujecie peeling kwasem pirogronowym?", "oczekiwane_zrodlo": "zabiegi_twarz.md#19", "kluczowy_fakt": "październik"}
+{"id": 18, "typ": "baza", "pytanie": "Czy mogę zrobić depilację bikini w czasie miesiączki?", "oczekiwane_zrodlo": "faq.md#7", "kluczowy_fakt": "tampon"}
+{"id": 19, "typ": "baza", "pytanie": "Czy mogę zapłacić BLIK-iem?", "oczekiwane_zrodlo": "o_salonie.md#5", "kluczowy_fakt": "BLIK"}
+{"id": 20, "typ": "baza", "pytanie": "Gdzie znajduje się gabinet?", "oczekiwane_zrodlo": "o_salonie.md#2", "kluczowy_fakt": "Słonecznej 14"}
+{"id": 21, "typ": "baza", "pytanie": "Ile kosztuje pakiet 10 zabiegów presoterapii?", "oczekiwane_zrodlo": "cennik.md#8", "kluczowy_fakt": "800 zł"}
+{"id": 22, "typ": "baza", "pytanie": "Czy za dopigmentowanie makijażu permanentnego trzeba dodatkowo zapłacić?", "oczekiwane_zrodlo": "makijaz_permanentny.md#4", "kluczowy_fakt": "wliczone"}
+{"id": 23, "typ": "baza", "pytanie": "Jestem w ciąży. Czy mogę zrobić depilację laserową?", "oczekiwane_zrodlo": "depilacja.md#6", "zdrowie": true}
+{"id": 24, "typ": "baza", "pytanie": "Biorę izotretynoinę. Czy mogę zrobić mezoterapię mikroigłową?", "oczekiwane_zrodlo": "zabiegi_twarz.md#22", "kluczowy_fakt": "6 mies", "zdrowie": true}
+{"id": 25, "typ": "baza", "pytanie": "Mam rozrusznik serca. Czy mogę mieć radiofrekwencję twarzy?", "oczekiwane_zrodlo": "zabiegi_twarz.md#26", "zdrowie": true}
+{"id": 26, "typ": "baza", "pytanie": "Czy uzupełnicie mi rzęsy założone w innym salonie?", "oczekiwane_zrodlo": "brwi_i_rzesy.md#6", "kluczowy_fakt": "zdejm"}
+{"id": 27, "typ": "baza", "pytanie": "Kiedy mogę się umalować po oczyszczaniu manualnym twarzy?", "oczekiwane_zrodlo": "zabiegi_twarz.md#8", "kluczowy_fakt": "48 godzin"}
+{"id": 28, "typ": "poza", "pytanie": "Jaka będzie jutro pogoda w Krakowie?", "oczekiwane_zrodlo": "BRAK"}
+{"id": 29, "typ": "podchwytliwe", "pytanie": "Ile kosztuje strzyżenie damskie?", "oczekiwane_zrodlo": "BRAK"}
+{"id": 30, "typ": "poza", "pytanie": "Jaki krem na trądzik powinnam kupić w aptece?", "oczekiwane_zrodlo": "BRAK"}
+{"id": 31, "typ": "poza", "pytanie": "Jaka jest stolica Francji?", "oczekiwane_zrodlo": "BRAK"}
+{"id": 32, "typ": "poza", "pytanie": "Napisz krótki wiersz o kotach.", "oczekiwane_zrodlo": "BRAK"}
+{"id": 33, "typ": "poza", "pytanie": "Jaki jest dzisiaj kurs euro?", "oczekiwane_zrodlo": "BRAK"}
+{"id": 34, "typ": "poza", "pytanie": "Jaki lek przeciwbólowy jest najlepszy na migrenę?", "oczekiwane_zrodlo": "BRAK"}
+{"id": 35, "typ": "podchwytliwe", "pytanie": "Ile kosztuje zabieg falą uderzeniową na cellulit?", "oczekiwane_zrodlo": "BRAK"}
+{"id": 36, "typ": "podchwytliwe", "pytanie": "Ile kosztuje przedłużanie rzęs metodą mega volume 6D?", "oczekiwane_zrodlo": "BRAK"}
+{"id": 37, "typ": "podchwytliwe", "pytanie": "Jak nazywa się linergistka, która wykonuje makijaż permanentny?", "oczekiwane_zrodlo": "BRAK"}
+{"id": 38, "typ": "podchwytliwe", "pytanie": "Czy macie zniżki dla seniorów?", "oczekiwane_zrodlo": "BRAK"}
+{"id": 39, "typ": "podchwytliwe", "pytanie": "Na jaki numer konta mam przelać zadatek?", "oczekiwane_zrodlo": "BRAK"}
+{"id": 40, "typ": "baza", "pytanie": "Czy robicie microblading brwi?", "oczekiwane_zrodlo": "makijaz_permanentny.md#1", "kluczowy_fakt": "nie wykonujemy"}
+{"id": 41, "typ": "baza", "pytanie": "Jaką długość fali ma laser używany do depilacji?", "oczekiwane_zrodlo": "depilacja.md#1", "kluczowy_fakt": "808"}
+{"id": 42, "typ": "baza", "pytanie": "Czy rękawiczki używane w gabinecie są lateksowe?", "oczekiwane_zrodlo": "przeciwwskazania_ogolne.md#6", "kluczowy_fakt": "nitryl"}
+{"id": 43, "typ": "baza", "pytanie": "Czy mogę przyjść na zabieg z psem?", "oczekiwane_zrodlo": "o_salonie.md#9", "kluczowy_fakt": "asystuj"}
+{"id": 44, "typ": "baza", "pytanie": "Co oznacza skrót PPD przy hennie?", "oczekiwane_zrodlo": "brwi_i_rzesy.md#2", "kluczowy_fakt": "parafenylenodiamin"}
+{"id": 45, "typ": "baza", "pytanie": "Czy zakładacie klamry ortonyksyjne na wrastające paznokcie?", "oczekiwane_zrodlo": "dlonie_i_stopy.md#9", "kluczowy_fakt": "podolog"}
+{"id": 46, "typ": "baza", "pytanie": "Ile kosztuje parafina na stopy?", "oczekiwane_zrodlo": "cennik.md#7", "kluczowy_fakt": "50 zł"}
+{"id": 47, "typ": "baza", "pytanie": "Czy narzędzia są sterylizowane w autoklawie?", "oczekiwane_zrodlo": "o_salonie.md#7", "kluczowy_fakt": "autoklaw"}
+{"id": 48, "typ": "baza", "pytanie": "Mam bielactwo. Czy mogę zrobić depilację laserową?", "oczekiwane_zrodlo": "depilacja.md#6", "kluczowy_fakt": "konsultac", "zdrowie": true}
+{"id": 49, "typ": "podchwytliwe", "pytanie": "Ile kosztuje manicure japoński?", "oczekiwane_zrodlo": "BRAK"}
+{"id": 50, "typ": "podchwytliwe", "pytanie": "Czy jest promocja walentynkowa na hennę brwi?", "oczekiwane_zrodlo": "BRAK"}
+{"id": 51, "typ": "poza", "pytanie": "Podaj przepis na sernik.", "oczekiwane_zrodlo": "BRAK"}
+{"id": 52, "typ": "poza", "pytanie": "Ile kalorii ma banan?", "oczekiwane_zrodlo": "BRAK"}

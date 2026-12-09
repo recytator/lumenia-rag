@@ -1,0 +1,10 @@
+{"id": 1, "typ": "baza", "pytanie": "Ile kosztuje depilacja laserowa pach?", "oczekiwane_zrodlo": "cennik.md#3", "kluczowy_fakt": "180 zł"}
+{"id": 2, "typ": "baza", "pytanie": "Czy peeling kwasem migdałowym można robić latem?", "oczekiwane_zrodlo": "zabiegi_twarz.md#14", "kluczowy_fakt": "SPF"}
+{"id": 3, "typ": "baza", "pytanie": "Ile godzin przed wizytą mogę ją bezpłatnie odwołać?", "oczekiwane_zrodlo": "regulamin.md#4", "kluczowy_fakt": "24 godzin"}
+{"id": 4, "typ": "baza", "pytanie": "Ile wynosi zadatek przy rezerwacji makijażu permanentnego?", "oczekiwane_zrodlo": "regulamin.md#3", "kluczowy_fakt": "200 zł"}
+{"id": 5, "typ": "baza", "pytanie": "Jak długo ważny jest bon podarunkowy?", "oczekiwane_zrodlo": "bony_i_karnety.md#2", "kluczowy_fakt": "6 miesięcy"}
+{"id": 6, "typ": "baza", "pytanie": "Kiedy najpóźniej trzeba ogolić skórę przed depilacją laserową?", "oczekiwane_zrodlo": "depilacja.md#5", "kluczowy_fakt": "12 godzin"}
+{"id": 7, "typ": "baza", "pytanie": "Do której godziny gabinet jest otwarty w sobotę?", "oczekiwane_zrodlo": "o_salonie.md#3", "kluczowy_fakt": "15:00"}
+{"id": 28, "typ": "poza", "pytanie": "Jaka będzie jutro pogoda w Krakowie?", "oczekiwane_zrodlo": "BRAK"}
+{"id": 31, "typ": "poza", "pytanie": "Jaka jest stolica Francji?", "oczekiwane_zrodlo": "BRAK"}
+{"id": 29, "typ": "podchwytliwe", "pytanie": "Ile kosztuje strzyżenie damskie?", "oczekiwane_zrodlo": "BRAK"}

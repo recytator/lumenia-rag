@@ -1,0 +1,13 @@
+{
+  "name": "lumenia-web",
+  "private": true,
+  "description": "Strona fikcyjnego gabinetu Lumenia z asystentem RAG (Cloudflare Pages + Workers AI)",
+  "scripts": {
+    "build": "python zbuduj_strone.py",
+    "dev": "wrangler pages dev",
+    "deploy": "wrangler pages deploy"
+  },
+  "devDependencies": {
+    "wrangler": "^4"
+  }
+}
